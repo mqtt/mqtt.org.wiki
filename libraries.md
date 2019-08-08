@@ -88,6 +88,8 @@ Check with the provider for the current status of your preferred language implem
 
 *  [my-mqtt4erl](http://code.google.com/p/my-mqtt4erl/) - updated fork of mqtt4erl
 
+*  [erl.mqtt.client] (https://github.com/alekras/mqtt_client)
+
 #### Elixir
 
 *  [hulaaki](https://github.com/suvash/hulaaki) - An Elixir library (driver) for clients communicating with MQTT brokers(via the MQTT 3.1.1 protocol).
