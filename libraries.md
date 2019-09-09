@@ -64,6 +64,8 @@ Check with the provider for the current status of your preferred language implem
 
 *  [Eclipse Paho Embedded C++](https://www.eclipse.org/paho/clients/c/embedded/)
 
+*  [mqtt_cpp](https://github.com/redboltz/mqtt_cpp) - MQTT client and server library based on C++14 and Boost.Asio. It supports MQTT v3.1.1 and v5.
+
 #### Clojure
 
 *  [Machine Head](http://clojuremqtt.info)
