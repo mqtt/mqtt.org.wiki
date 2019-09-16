@@ -108,6 +108,7 @@ Check with the provider for the current status of your preferred language implem
 #### Haskell
 
 * [mqtt-hs](http://hackage.haskell.org/package/mqtt-hs)
+* [net-mqtt](http://hackage.haskell.org/package/net-mqtt) (3.1.1 and 5.0 client)
 
 #### Java
 
