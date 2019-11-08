@@ -134,6 +134,8 @@ Check with the provider for the current status of your preferred language implem
 
 *  [HiveMQ MQTT Client](https://github.com/hivemq/hivemq-mqtt-client) - MQTT 5.0 and MQTT 3.1.1 compatible and feature-rich high-performance Java client library with different API flavours and backpressure support
 
+* [ActiveMQ Client](https://github.com/apache/activemq/tree/master/activemq-client)
+
 #### Javascript / Node.js
 
 *  [Eclipse Paho HTML5 JavaScript over WebSocket.](https://github.com/eclipse/paho.mqtt.javascript)
