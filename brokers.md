@@ -11,7 +11,7 @@
 - [VerneMQ](https://verne.mq)
 - [Solace](http://dev.solacesystems.com)
 - [CloudMQTT](https://www.cloudmqtt.com)
-- [emqttd](https://github.com/emqtt/emqttd)
+- [EMQ X](https://github.com/emqx/emqx). Scalable and Reliable Real-time MQTT 5.0 Message Broker for IoT in 5G Era.
 - [Wave](https://github.com/gbour/wave)
 - [vertx-mqtt-broker](https://github.com/GruppoFilippetti/vertx-mqtt-broker)
 - [JoramMQ](http://www.scalagent.com/en/jorammq-33/products/overview)
