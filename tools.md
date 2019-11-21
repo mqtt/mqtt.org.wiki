@@ -38,6 +38,8 @@ A number of tools make it simple to publish or subscribe on MQTT topics. Some ar
 
 * [mqtt-stats](https://github.com/gambitcomminc/mqtt-stats) - MQTT Topic Statistics
 
+* [MQTTX](https://github.com/emqx/MQTTX) - MQTTX is a cross-platform MQTT desktop client open sourced by EMQ, which supports macOS, Linux, and Windows. MQTTX adopts the form of chat interface, which simplifies the page operation, facilitates the user to quickly test the MQTT/MQTTS connection, publish and subscribe to MQTT messages.
+
 ### Command line tools
 
 * [mosquitto_pub/mosquitto_sub](http://mosquitto.org) - Publish/Subscribe command line clients, provided with the mosquitto package.
