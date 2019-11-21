@@ -30,4 +30,5 @@ There is a large community of people involved with MQTT on Twitter. If you wish 
 *  [gnatmq](http://twitter.com/gnatmq) - GnatMQ broker project Twitter ID
 *  [mqtt_spy](http://twitter.com/mqtt_spy) - Twitter account for the [mqtt-spy](http://kamilfb.github.io/mqtt-spy/) project
 *  [vernemq](http://twitter.com/vernemq) - VerneMQ broker Twitter ID
+*  [EMQ X](https://twitter.com/emqtt) - EMQ X Twitter ID
 *  [pimatic-mqtt](https://pimatic.org/plugins/pimatic-mqtt/) - MQTT plugin for Pimatic (https://github.com/wutu/pimatic-mqtt)
