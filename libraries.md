@@ -223,6 +223,8 @@ Check with the provider for the current status of your preferred language implem
 
 *  [HBMQTT](https://github.com/beerfactory/hbmqtt)
 
+* [mqttools](https://github.com/eerimoq/mqttools)
+
 #### REXX
 
 *  [REXX MQTT](https://github.com/DougieLawson/REXX_MQTT)
