@@ -26,4 +26,4 @@ Some steps may be skipped if not supported by the particular client.
 
 [Discussion of using JmDNS and MQTT](http://joergwende.wordpress.com/2013/11/10/using-jmdns-and-mqtt-together/)
 
-[autodiscovery for mosquitto (bug tracker)](https///bugs.launchpad.net/mosquitto/+bug/902916)
+[autodiscovery for mosquitto (bug tracker)](https:///bugs.launchpad.net/mosquitto/+bug/902916)
