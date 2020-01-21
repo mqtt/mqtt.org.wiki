@@ -16,7 +16,7 @@ field | value
 _address_ | `mqtt.eclipse.org`
 _port_ | `1883`, `80` (WebSockets), `443`(WebSockets+SSL)
 _type_ | mosquitto
-_info_ | [web page](http://iot.eclipse.org/sandbox.html), [Xively statistics](https://xively.com/feeds/59871), [topics and HTTP bridge](http://eclipse.mqttbridge.com)
+_info_ | [web page](http://iot.eclipse.org/sandbox.html)
 
 ***
 
@@ -25,7 +25,7 @@ field | value
 _address_ | `test.mosquitto.org`
 _port_ | `1883`, `8883` (SSL), `8884` (SSL+Client certificate), `8080` (WebSockets), `8081`(WebSockets+SSL)
 _type_ | mosquitto
-_info_ | [web page](http://test.mosquitto.org), [Xively statistics](https://xively.com/feeds/43810), [topics and HTTP bridge](http://test-mosquitto.heroku.com)
+_info_ | [web page](http://test.mosquitto.org), [topics and HTTP bridge](http://test-mosquitto.heroku.com)
 
 
 ***
@@ -62,7 +62,7 @@ field | value
 _address_ | `mqtt.swifitch.cz` 
 _port_ | `1883` (MQTT)
 _type_ | `mosquitto`
-_info_ | Free, it is mostly running for [Swifitch project](http://www.swifitch.cz), but you can use it too for testing your IoT or whatever ;), it is running on ~~Raspberry Pi~~ profesional VPS.
+_info_ | Free, it is mostly running for [Swifitch project](http://www.swifitch.cz), but you can use it too for testing your IoT or whatever ;), it is running on ~~Raspberry Pi~~ professional VPS.
 
 ***
 
