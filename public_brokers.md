@@ -23,7 +23,7 @@ _info_ | [web page](http://iot.eclipse.org/sandbox.html), [Xively statistics](ht
 field | value
 ------|------
 _address_ | `test.mosquitto.org`
-_port_ | `1883`, `8883` (SSL), `8884` (SSL), `80` (WebSockets)
+_port_ | `1883`, `8883` (SSL), `8884` (SSL+Client certificate), `8080` (WebSockets), `8081`(WebSockets+SSL)
 _type_ | mosquitto
 _info_ | [web page](http://test.mosquitto.org), [Xively statistics](https://xively.com/feeds/43810), [topics and HTTP bridge](http://test-mosquitto.heroku.com)
 
