@@ -108,3 +108,11 @@ _address_ | [`mqtt.teserakt.io`](http://mqtt.teserakt.io)
 _port_ | `1883` (TCP)
 _type_ | VerneMQ
 _info_ | free, open, not for production (several performance limits, etc.), operated by [Teserakt](https://teserakt.io) 
+
+
+field | value
+------|------
+_address_ | [`adafruit.io`](http://io.adafruit.com)
+_port_ | `1883` (TCP), `8883` (SSL), `443` (Secure WebSockets)
+_type_ | Adafruit IO
+_info_ | requires sign-up, free plan available (30 data points per minute, 30 days of data storage, 5 feed limit), [getting started](https://learn.adafruit.com/welcome-to-adafruit-io), [MQTT API Docs](https://io.adafruit.com/api/docs/mqtt.html#adafruit-io-mqtt-api), [REST API Docs](https://io.adafruit.com/api/docs/#adafruit-io-http-api).
