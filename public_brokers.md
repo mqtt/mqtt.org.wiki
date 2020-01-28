@@ -109,6 +109,7 @@ _port_ | `1883` (TCP)
 _type_ | VerneMQ
 _info_ | free, open, not for production (several performance limits, etc.), operated by [Teserakt](https://teserakt.io) 
 
+***
 
 field | value
 ------|------
