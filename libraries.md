@@ -1,11 +1,10 @@
-> Note: although there are a range of options available for developers interested in MQTT,
+> Note: although there is a range of options available for developers interested in MQTT,
 not all of the client APIs listed below are current. Some are at an early or experimental stage of
-development, whilst others are stable and mature. Additionally, some may not provide full support 
-for all of the features of the latest MQTT specification – for example, some may only support QoS 0, 
+development, whilst others are stable and mature. Additionally, some may not provide full support for all of the features of the latest MQTT specification – for example, some may only support QoS 0, 
 not include authentication, etc.
 
 
-Check with the provider for the current status of your preferred language implementation; and remember to respect the licenses that different implementations are published under.
+Check with the provider for the current status of your preferred language implementation, and remember to respect the licenses that different implementations are published under.
 
 #### Device-Specific
 
@@ -75,6 +74,7 @@ Check with the provider for the current status of your preferred language implem
 #### Dart
 
 *  [mqtt.dart](http://pub.dartlang.org/packages/mqtt)
+*  [mqtt_client](https://pub.dev/packages/mqtt_client)
 
 #### Delphi
 
@@ -128,7 +128,7 @@ Check with the provider for the current status of your preferred language implem
 
 *  [IA92](http://www-01.ibm.com/support/docview.wss?rs=171&uid=swg24006006&loc=en_US&cs=utf-8&lang=en) - *deprecated* IBM IA92 support pack, use Eclipse Paho GUI client instead. A useful MQTT Java swing GUI for publishing & subscribing. The Eclipse Paho GUI is identical but uses newer client code
 
-* [vertx-mqtt-client](https://github.com/vert-x3/vertx-mqtt-client) is an open-source, high performance, non-blocking MQTT client built as a part of vert.x's jvm toolkit.
+* [vertx-mqtt-client](https://github.com/vert-x3/vertx-mqtt-client) is an open-source, high performance, non-blocking MQTT client built as a part of vert.x's JVM toolkit.
 
 * [Qatja](https://github.com/Qatja) is a Java client library for MQTT 3.1.1 with specific implementation for Android and Processing
 
@@ -146,7 +146,7 @@ Check with the provider for the current status of your preferred language implem
 
 *  [IBM-provided PhoneGap / Apache Cordova MQTT plug-in for Android](http://www-01.ibm.com/support/docview.wss?rs=171&uid=swg24033580&loc=en_US&cs=utf-8&lang=en) - JavaScript API is identical to Eclipse Paho HTML5 JavaScript
 
-*  [Ascoltatori](https://github.com/mcollina/ascoltatori) - a node.js pub/sub library that allows access to Redis, AMQP, MQTT and ZeroMQ with the same API.
+*  [Ascoltatori](https://github.com/mcollina/ascoltatori) - a node.js pub/sub library that allows access to Redis, AMQP, MQTT, and ZeroMQ with the same API.
 
 #### LotusScript
 
