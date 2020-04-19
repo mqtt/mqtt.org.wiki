@@ -136,6 +136,8 @@ Check with the provider for the current status of your preferred language implem
 
 * [ActiveMQ Client](https://github.com/apache/activemq/tree/master/activemq-client)
 
+* [Akiro MQTT Client] (https://github.com/Sentienz/akiro-clients, https://theakiro.com/)
+
 #### Javascript / Node.js
 
 *  [Eclipse Paho HTML5 JavaScript over WebSocket.](https://github.com/eclipse/paho.mqtt.javascript)
