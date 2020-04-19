@@ -136,7 +136,7 @@ Check with the provider for the current status of your preferred language implem
 
 * [ActiveMQ Client](https://github.com/apache/activemq/tree/master/activemq-client)
 
-* [Sentienz Akiro MQTT Client] (https://github.com/Sentienz/akiro-clients) - MQTT 3.1.1 compatible [Akiro MQTT broker](https://theakiro.com/) Java client with callbacks.
+* [Sentienz Akiro MQTT Client](https://github.com/Sentienz/akiro-clients) - MQTT 3.1.1 compatible [Akiro MQTT broker](https://theakiro.com/) Java client with callbacks.
 
 #### Javascript / Node.js
 
