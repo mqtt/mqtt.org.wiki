@@ -18,7 +18,8 @@ A number of tools make it simple to publish or subscribe on MQTT topics. Some ar
 
 *  [Moquette](https://github.com/andsel/moquette ) - an open source JAVA broker for MQTT protocol.
 
-*  [IOTSIM.IO](http://mqttlab.iotsim.io ) - SaaS MQTT lab.
+*  [IOTSIM.IO](http://mqttlab.iotsim.io ) - SaaS MQTT lab for web-based MQTT testing.
+
 *  [MQTT WebSocket Toolkit](http://tools.emqx.io) - MQTT WebSocket Toolkit adopts the form of chat interface, simplifies the page operation logic, and facilitates users to test and verify MQTT application scenarios quickly.
 
 ### Mobile platforms
