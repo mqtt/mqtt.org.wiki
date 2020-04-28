@@ -24,6 +24,11 @@ Have an idea for an MQTT app but don't have the time, skill or knowledge to crea
 
 *  LED panel client and server
 
+*  MQTT for AWK.  AWK is on resource constrained busy box linux systems allowing MQTT connectivity without need for additional run-time systems like Python.
+    * code in development can be found here: https://github.com/jamesrbent1ey/awktools
+    * feel free to offer suggestions for improvement including better binary character processing and/or I/O usage.
+    * alternative ideas also welcome.
+
 *  add your idea here :-)
 ## Completed
 
