@@ -62,3 +62,5 @@ This page attempts to document the features that various MQTT servers (brokers) 
 * Additional protocols support (WMQ, AMQP, MQTTs, etc)
 
 _This is in need of expanding. Please add known information about known brokers to this table and include any known limitations, too._
+
+For a broker comparison (Although its outdated for sure now), see also https://github.com/mqtt/mqtt.github.io/issues/37 and the attached PDF file.
