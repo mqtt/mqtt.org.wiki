@@ -7,6 +7,11 @@
 
 ***
 
+## Akiro by [Sentienz](https://sentienz.com/)
+
+[Akiro](https://theakiro.com/) MQTT Broker is a high scale MQTT broker and needs a 10 node cluster for 10 Million active MQTT connections. It's written in Java with Vert.X's async paradigm.
+
+
 ## Apache ActiveMQ
 
 Details of “classic” [ActiveMQ’s](http://activemq.apache.org/index.html) support for MQTT are available [here](http://activemq.apache.org/mqtt.html).
