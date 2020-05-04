@@ -24,6 +24,9 @@ The “next generation” of ActiveMQ, [Artemis](http://activemq.apache.org/arte
 
 [MQTTRoute](https://www.bevywise.com/mqtt-broker/) is a high performance broker.  The [Secure MQTT Broker](https://www.bevywise.com/mqtt-broker/) is written in C & Python and works with all standard MQTT Clients. Bevywise MQTT Broker has a FREE and affordable premium version. MQTTRoute can be customized to write data to any data store using [standard connectors](https://github.com/bevywise-networks/) or custom implementations. Try the [publicly hosted MQTTRoute](http://mqttroute.com/)
 
+## ejabberd
+[ejabberd](https://www.process-one.net/en/ejabberd) is an open-source MQTT broker written in Erlang and supported by ProcessOne. ejabberd introduced MQTT 5.0 broker services on top of its renowned XMPP server starting with [version 19.02](https://www.process-one.net/blog/ejabberd-19-02-the-mqtt-edition/) through `mod_mqtt`. It relies on ejabberd infrastructure code that has been battle tested for 15+ years, like the clustering engine. ejabberd MQTT broker has been verified on large scale systems and can support millions of concurrent connections highly efficiently.
+
 ## Emitter 
 
 [Emitter](https://emitter.io) is clustered and open-source MQTT broker, written entirely in Go. It proposes several additional features on top of a traditional MQTT broker, as it includes custom per-topic security and shared-nothing scalable architecture which helps you avoid single points of failure. Full source-code available on [GitHub](https://github.com/emitter-io/emitter).
