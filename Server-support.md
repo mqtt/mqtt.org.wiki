@@ -8,6 +8,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 |[AWS IoT Services](https://aws.amazon.com/en/iot/)|✔|✔|✔|Client certificates|?|✘|✔|§|✔|✔|✘|✘|✔|
 |[Apache ActiveMQ Artemis](http://activemq.apache.org/)|✔|✔|✔|JAAS|✘|✘|✔|✔|✔|✔|✔|✘|✔|
 |[BevywiseIoTPlatform](https://www.bevywise.com/iot-platform/)|✔|✔|✔|Key based|✔|✔|✔|✔|✔|✔|**rm**|✘|✔|
+|[ClearBlade](https://clearblade.com/)|✔|✔|✔|OAuth based User/Pass & Per-channel authorization|?|✔|✔|✔|✔|✔|?|✘|✔|
 |[ejabberd](https://www.process-one.net/en/ejabberd)|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|
 |[emitter](https://github.com/emitter-io/emitter)|✔|✘|✘|Per-channel authorization|✘|✘|✔|✔|✔|✔|✘|✘|✔|
 |[emqttd / EMQ](http://emqtt.io)|✔|✔|✔|Username/Password, JWT, LDAP, ClientID, ...|✔|✔|✔|✔|✔|✔|✔|✘|✔|
@@ -52,6 +53,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 
 # Limitations
 * [AWS IoT Services](https://aws.amazon.com/en/iot/) reserves some topics starting with `$`.
+* [ClearBlade](https://clearblade.com/) reserves some topics starting with `$`.
 * [mosquitto](https://mosquitto.org/) clustering is achieved on backend level (redis, amqp, etc).
 * [MQTT.js](https://github.com/mqttjs/MQTT.js) will accept connections with username and password supplied, but does not actually authenticate the connection.
 * [Software AG Universal Messaging](https://www.softwareag.com/de/products/az/universal_messaging/default.html) provides Active/Active clustering (over a proprietary protocol) and bridging (over a proprietary protocol).
