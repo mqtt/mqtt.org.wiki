@@ -8,6 +8,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 |[AWS IoT Services](https://aws.amazon.com/en/iot/)|✔|✔|✔|Client certificates|?|✘|✔|§|✔|✔|✘|✘|✔|
 |[Apache ActiveMQ Artemis](http://activemq.apache.org/)|✔|✔|✔|JAAS|✘|✘|✔|✔|✔|✔|✔|✘|✔|
 |[BevywiseIoTPlatform](https://www.bevywise.com/iot-platform/)|✔|✔|✔|Key based|✔|✔|✔|✔|✔|✔|**rm**|✘|✔|
+|[ejabberd](https://www.process-one.net/en/ejabberd)|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|
 |[emitter](https://github.com/emitter-io/emitter)|✔|✘|✘|Per-channel authorization|✘|✘|✔|✔|✔|✔|✘|✘|✔|
 |[emqttd / EMQ](http://emqtt.io)|✔|✔|✔|Username/Password, JWT, LDAP, ClientID, ...|✔|✔|✔|✔|✔|✔|✔|✘|✔|
 |[flespi](https://flespi.com/mqtt-broker)|✔|✔|✔|✔|✘|✘|✔|✔|✔|✔|✘|✘|✔|
