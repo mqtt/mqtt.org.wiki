@@ -22,6 +22,8 @@ A number of tools make it simple to publish or subscribe on MQTT topics. Some ar
 
 *  [MQTT WebSocket Toolkit](http://tools.emqx.io) - MQTT WebSocket Toolkit adopts the form of chat interface, simplifies the page operation logic, and facilitates users to test and verify MQTT application scenarios quickly.
 
+*  [MQTT.Cool Test Client](https://testclient-cloud.mqtt.cool/) - A web interface for testing interaction between MQTT.Cool and any MQTT broker.
+
 ### Mobile platforms
 
 *  [MQTT on Android](mqtt_on_the_android_platform)
@@ -86,6 +88,8 @@ A number of tools make it simple to publish or subscribe on MQTT topics. Some ar
 * [OPC Router](https://www.opc-router.com/4_1-mqtt-client-opc-router-plug-in-en/) - MQTT Gateway (publisher/subscriber) with various plug-ins
 
 * [zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) - ZigBee gateway that exposes ZigBee certified devices (Philis Hue, Xiaomi Aqara, ...) via mqtt. Commonly used for home automation. [list of supported devices](https://www.zigbee2mqtt.io/information/supported_devices.html)
+
+* [MQTT.Cool](https://mqtt.cool) - A web gateway that optimizes any MQTT broker when sending real-time data to web clients with automatic throttling.
 
 ### Misc
 
