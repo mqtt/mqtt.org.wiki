@@ -11,7 +11,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 |[ClearBlade](https://clearblade.com/)|✔|✔|✔|OAuth based User/Pass & Per-channel authorization|?|✔|✔|✔|✔|✔|?|✘|✔|
 |[ejabberd](https://www.process-one.net/en/ejabberd)|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|
 |[emitter](https://github.com/emitter-io/emitter)|✔|✘|✘|Per-channel authorization|✘|✘|✔|✔|✔|✔|✘|✘|✔|
-|[emqttd / EMQ](http://emqtt.io)|✔|✔|✔|Username/Password, JWT, LDAP, ClientID, ...|✔|✔|✔|✔|✔|✔|✔|✘|✔|
+|[EMQ X](https://www.emqx.io)|✔|✔|✔|Username/Password, JWT, LDAP, ClientID, ...|✔|✔|✔|✔|✔|✔|✔|✘|✔|
 |[flespi](https://flespi.com/mqtt-broker)|✔|✔|✔|✔|✘|✘|✔|✔|✔|✔|✘|✘|✔|
 |[GnatMQ / M2MQTT](https://github.com/ppatierno/gnatmq)|✔|✔|✔|Username/Password|✘|✘|✔|✔|✘|✘|✘|✘|✔|
 |[HBMQTT](https://github.com/beerfactory/hbmqtt)|✔|✔|✔|Username/Password, Client certificates|✔|✔|✔|✔|✘|✔|✔|✘|✔|
