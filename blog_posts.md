@@ -46,3 +46,8 @@ If you came across an interesting blog post please add it here.
 
 * [MQTT 101 – How to Get Started with the lightweight IoT Protocol](http://www.hivemq.com/how-to-get-started-with-mqtt/)
 
+* [ESP8266 connects to the free public MQTT broker](https://www.emqx.io/blog/esp8266-connects-to-the-public-mqtt-broker)
+
+* [The comparison of usual MQTT client tools in 2020](https://www.emqx.io/blog/mqtt-client-tools)
+
+* [Monitoring MQTT broker with Prometheus and Grafana](https://www.emqx.io/blog/emqx-prometheus-grafana)
