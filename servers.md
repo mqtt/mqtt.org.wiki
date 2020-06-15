@@ -31,13 +31,13 @@ The “next generation” of ActiveMQ, [Artemis](http://activemq.apache.org/arte
 
 [Emitter](https://emitter.io) is clustered and open-source MQTT broker, written entirely in Go. It proposes several additional features on top of a traditional MQTT broker, as it includes custom per-topic security and shared-nothing scalable architecture which helps you avoid single points of failure. Full source-code available on [GitHub](https://github.com/emitter-io/emitter).
 
-## EMQ X Broker
+## EMQ X
 
-[EMQ X Broker](https://github.com/emqx/emqx) is a fully open source, highly scalable, highly available distributed MQTT messaging broker for IoT, M2M and Mobile applications that can handle tens of millions of concurrent clients.
+[EMQ X MQTT Broker](https://www.emqx.io/products/broker) is a fully open source, highly scalable, highly available distributed MQTT messaging broker for IoT, M2M and Mobile applications that can handle tens of millions of concurrent clients.
 
 Starting from 3.0 release, EMQ X broker fully supports MQTT V5.0 protocol specifications and backward compatible with MQTT V3.1 and V3.1.1, as well as other communication protocols such as MQTT-SN, CoAP, LwM2M, WebSocket and STOMP. The 3.0 release of the EMQ X broker can scaled to 10+ million concurrent MQTT connections on one cluster.
 
-[emqx.io](https://emqx.io/) / [@emqtt](https://twitter.com/emqtt)
+[@emqtt](https://twitter.com/emqtt)
 
 ## Eurotech Everywhere Device Cloud
 
