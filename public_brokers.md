@@ -25,7 +25,7 @@ field | value
 _address_ | `test.mosquitto.org`
 _port_ | `1883`, `8883` (SSL), `8884` (SSL+Client certificate), `8080` (WebSockets), `8081`(WebSockets+SSL)
 _type_ | mosquitto
-_info_ | [web page](http://test.mosquitto.org), [topics and HTTP bridge](http://test-mosquitto.heroku.com)
+_info_ | [web page](http://test.mosquitto.org), [topics and HTTP bridge](http://test-mosquitto.heroku.com), self-signed certificate (can cause errors with test clients)
 
 
 ***
