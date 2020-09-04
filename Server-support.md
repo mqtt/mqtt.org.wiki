@@ -34,6 +34,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 |[SwiftMQ](http://www.swiftmq.com/landing/router/index.html)|✔|✔|✔|✔|✔|✘|✔|✔|✔|✘|✔|✘|✔|
 |[TraferoTstack](https://github.com/trafero/tstack)|✔|✔|✔|✔|✘|✘|✔|✔|✘|✘|✘|✘|✘|
 |[VerneMQ](https://vernemq.com/)|✔|✔|✔|Username/Password|✔|✔|✔|✔|✔|✔|✔|✘|✔|
+|[Waterstream](https://waterstream.io/)|✔|✔|✔|Username/Password, SSL client certificates|✔|✘|✔|✔|✔|✔|✘|**rm**|✔|
 
 # Keys
 * ✔ means: Supported
