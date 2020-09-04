@@ -1,7 +1,7 @@
 Using URIs to connect to a MQTT server
 ======================================
 
-URIs are useful to provide serval pieces of information in a single compact string. They can be used to convey all the information required to connect to a MQTT server.
+URIs are useful to provide several pieces of information in a single compact string. They can be used to convey all the information required to connect to a MQTT server.
 
 The format is like this:
 
