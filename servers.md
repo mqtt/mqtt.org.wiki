@@ -146,6 +146,5 @@ Features:
     Easy configurable (YAML based)
     Supports WebSocket
 
-## Erl.mqtt.server
-[erl.mqtt.server](https://github.com/alekras/erl.mqtt.server) MQTT server is designed for communication in Machine to Machine (M2M) and Internet of Things (IoT) contexts and implements MQTT protocol versions 3.1 and 3.1.1. The server is written in Erlang as OTP application.
-
+## Erlang MQTT server (erl.mqtt.server)
+[erl.mqtt.server](https://github.com/alekras/erl.mqtt.server) MQTT server is designed for communication in Machine to Machine (M2M) and Internet of Things (IoT) contexts and implements MQTT protocol versions 3.1, 3.1.1 and 5.0. The server is written in Erlang as OTP application. MQTT server and MQTT [client](https://github.com/alekras/mqtt_client) are designed with common base [library](https://github.com/alekras/erl.mqtt.common).
