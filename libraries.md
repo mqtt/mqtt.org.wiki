@@ -258,6 +258,7 @@ Check with the provider for the current status of your preferred language implem
 #### Swift
 
 * [CocoaMQTT](https://github.com/emqtt/CocoaMQTT) - An MQTT client for iOS and OS X written with Swift
+* [mqtt-nio](https://github.com/adam-fowler/mqtt-nio) - A Swift NIO based MQTT 3.1.1 client
 
 #### Tcl
 
