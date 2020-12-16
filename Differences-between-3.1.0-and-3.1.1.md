@@ -7,7 +7,7 @@ http://public.dhe.ibm.com/software/dw/webservices/ws-mqtt/mqtt-v3r1.html
 http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html
 
 
-| No. | Description                                          | Reference in 3.1.1 spec     |
+| No. | Description                                          | Reference to 3.1.1 specification     |
 |-----|------------------------------------------------------|-----------------------------|
 | 1.  | Strings must all be verified to be valid UTF-8       | 1.5.3 UTF-8 encoded strings |
 | 2.  | Must disconnect if string contains NULL              | 1.5.3 UTF-8 encoded strings |
@@ -20,8 +20,8 @@ http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html
 | 9.  | CONNACK has new "session present" flag               | 3.2.2.2 Session Present     |
 | 10. | Ensure that DUP isn't set for QoS 0                  | 3.3.1.1 DUP                 |
 | 11. | SUBACK can now indicate failure                      | 3.9.3 Suback Payload        |
-| 12. | Clients are allowed to send further Control Packets immediately after sending a CONNECT Packet | 3.1.4 Response
-
+| 12. | Clients are allowed to send further Control Packets immediately after sending a CONNECT Packet | 3.1.4 Response|
+| 13. | Allow use of WebSocket to initiate connection        | 6 Using WebSocket as a network transport |
 
 ## Other more general changes
 
