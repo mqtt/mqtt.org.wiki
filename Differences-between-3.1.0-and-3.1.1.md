@@ -30,8 +30,9 @@ http://docs.oasis-open.org/mqtt/mqtt/v3.1.1/mqtt-v3.1.1.html
 
 ## Terminology changes
 
+* **MQ Telemetry Transport** is now **MQTT**
 * MQTT **Broker** is now MQTT **Server**
 * **Message ID** is now **Packet ID**
-* **Message Type** is now **Packet Type**
-* Subscribe and Unsubscribe take **Topic Filters**, rather than **Topic names**
+* **command message** is now **Control Packet**
+* Control Packets "Subscribe" and "Unsubscribe" take **Topic Filters**, rather than **Topic names**
 
