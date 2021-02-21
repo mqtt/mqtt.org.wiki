@@ -104,11 +104,12 @@ Check with the provider for the current status of your preferred language implem
 
 *  [Eclipse Paho Go](https://github.com/eclipse/paho.mqtt.golang)
 *  [mqtt by jeffallen](https://github.com/jeffallen/mqtt)
+*  [mqtt + mqttc(1)](https://github.com/pascaldekloe/mqtt) — correct client library
 
 #### Haskell
 
-* [mqtt-hs](http://hackage.haskell.org/package/mqtt-hs)
-* [net-mqtt](http://hackage.haskell.org/package/net-mqtt) (3.1.1 and 5.0 client)
+*  [mqtt-hs](http://hackage.haskell.org/package/mqtt-hs)
+*  [net-mqtt](http://hackage.haskell.org/package/net-mqtt) (3.1.1 and 5.0 client)
 
 #### Java
 
