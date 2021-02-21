@@ -104,7 +104,7 @@ Check with the provider for the current status of your preferred language implem
 
 *  [Eclipse Paho Go](https://github.com/eclipse/paho.mqtt.golang)
 *  [mqtt by jeffallen](https://github.com/jeffallen/mqtt)
-*  [mqtt + mqttc(1)](https://github.com/pascaldekloe/mqtt) — correct client library
+*  [MQTT🤖](https://github.com/pascaldekloe/mqtt) — correct client library + mqttc(1)
 
 #### Haskell
 
