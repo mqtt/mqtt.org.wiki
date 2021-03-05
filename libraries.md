@@ -232,6 +232,10 @@ Check with the provider for the current status of your preferred language implem
 
 *  [REXX MQTT](https://github.com/DougieLawson/REXX_MQTT)
 
+#### Rust
+
+* [minimq](https://github.com/quartiq/minimq) (`no-std`/embedded)
+
 #### Prolog
 
 *  [MQTT Pack](https://github.com/olsky/swi-mqtt-pack) - Mosquitto library as a SWI-Prolog pack
