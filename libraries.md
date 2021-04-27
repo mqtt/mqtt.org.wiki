@@ -214,6 +214,8 @@ Check with the provider for the current status of your preferred language implem
 
 *  [sskaje's MQTT library](http://github.com/sskaje/mqtt)
 
+*  [Simps/MQTT](https://github.com/simps/mqtt)  - MQTT Protocol Analysis and Coroutine Client for PHP. Support for 3.1, 3.1.1 and 5.0 versions of the MQTT protocol
+
 #### Python
 
 *  [Eclipse Paho Python](https://github.com/eclipse/paho.mqtt.python) - originally the mosquitto Python client
