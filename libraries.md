@@ -151,6 +151,14 @@ Check with the provider for the current status of your preferred language implem
 
 *  [Ascoltatori](https://github.com/mcollina/ascoltatori) - a node.js pub/sub library that allows access to Redis, AMQP, MQTT, and ZeroMQ with the same API.
 
+#### LabVIEW
+
+* [LV-MQTT-Client](https://github.com/LabVIEW-Open-Source/MQTT-Client) by G Open Source Project
+* [MQTT-LabVIEW](https://github.com/mradziwo/mqtt-LabVIEW)
+* [Quaxo-MQTT](https://github.com/smay4finger/Quaxo_MQTT_LabVIEW)
+* [daq-io MQTT](https://forums.ni.com/t5/Example-Code/MQTT-Client-API-in-native-LabVIEW/ta-p/3520582?profile.language=en)
+* [WireQueue MQTT Driver](https://www.ni.com/en-ca/shop/software/products/wirequeue-mqtt-driver.html)
+
 #### LotusScript
 
 *  [MQTT From LotusScript](https://tingenek.wordpress.com/2011/11/30/mqtt-with-lotus-notes/)
