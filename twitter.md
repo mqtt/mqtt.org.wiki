@@ -20,6 +20,7 @@ There is a large community of people involved with MQTT on Twitter. If you wish 
 *  [krital](http://twitter.com/krital) - Alex Kritikos
 *  [wutu](https://twitter.com/wutu_cz) - Marek Kail
 *  [emmaodunlade](https://twitter.com/emmaodunlade) - Emmanuel Odunlade
+*  [grodansparadis](https://twitter.com/grodansparadis) - Åke Hedman, Maintainer of VSCP & Friends
 
 
 ## Projects and sites
@@ -32,3 +33,4 @@ There is a large community of people involved with MQTT on Twitter. If you wish 
 *  [vernemq](http://twitter.com/vernemq) - VerneMQ broker Twitter ID
 *  [EMQ X](https://twitter.com/emqtt) - EMQ X Twitter ID
 *  [pimatic-mqtt](https://pimatic.org/plugins/pimatic-mqtt/) - MQTT plugin for Pimatic (https://github.com/wutu/pimatic-mqtt)
+*  [VSCP](https://www.vscp.org) - MQTT <-> low resource devices
