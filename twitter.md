@@ -33,4 +33,3 @@ There is a large community of people involved with MQTT on Twitter. If you wish 
 *  [vernemq](http://twitter.com/vernemq) - VerneMQ broker Twitter ID
 *  [EMQ X](https://twitter.com/emqtt) - EMQ X Twitter ID
 *  [pimatic-mqtt](https://pimatic.org/plugins/pimatic-mqtt/) - MQTT plugin for Pimatic (https://github.com/wutu/pimatic-mqtt)
-*  [VSCP](https://www.vscp.org) - MQTT <-> low resource devices
