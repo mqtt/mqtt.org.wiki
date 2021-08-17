@@ -4,6 +4,16 @@ Note: none of these test brokers (except mqtt.flespi.io and myqtthub.com) carry 
 
 field | value
 ------|------
+_address_ | `saas.theakiro.com`
+_port_ | `1883` (TCP), `80` (WebSocket), `8883` (SSL), `443` (Secure WebSockets), `8080` (HTTP based MQTT messaging)
+_type_ | akiro mqtt
+_info_ | requires signup/username, [information page](https://akiroio.com/), [Sign UP ](https://akiroio.com/tryNow?UTM_Source=github)
+
+***
+
+
+field | value
+------|------
 _address_ | `mqtt.flespi.io`
 _port_ | `1883` (TCP), `80` (WebSocket), `8883` (SSL), `443` (Secure WebSockets)
 _type_ | flespi
