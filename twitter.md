@@ -21,6 +21,7 @@ There is a large community of people involved with MQTT on Twitter. If you wish 
 *  [wutu](https://twitter.com/wutu_cz) - Marek Kail
 *  [emmaodunlade](https://twitter.com/emmaodunlade) - Emmanuel Odunlade
 *  [grodansparadis](https://twitter.com/grodansparadis) - Åke Hedman, Maintainer of VSCP & Friends
+*  [lufeidot](https://twitter.com/lufeidot) - Luffy, Creator of [PHPMQTT](https://github.com/simps/mqtt)
 
 
 ## Projects and sites
