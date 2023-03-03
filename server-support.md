@@ -35,7 +35,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 |[TraferoTstack](https://github.com/trafero/tstack)|✔|✔|✔|✔|✘|✘|✔|✔|✘|✘|✘|✘|✘|
 |[VerneMQ](https://vernemq.com/)|✔|✔|✔|Username/Password|✔|✔|✔|✔|✔|✔|✔|✔|✔|
 |[Waterstream](https://waterstream.io/)|✔|✔|✔|Username/Password, SSL client certificates|✔|✘|✔|✔|✔|✔|✘|**rm**|✔|
-|[mmqtt](https://github.com/MrHKing/mmqtt)|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|✘|✘|✔|
+|[mmqtt](https://github.com/MrHKing/mmqtt)|✔|✔|✔|✔|✔|✔|✔|✔|✔|✔|§|✘|✔|
 # Keys
 * ✔ means: Supported
 * ✘ means: Not supported
