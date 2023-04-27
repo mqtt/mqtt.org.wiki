@@ -24,7 +24,7 @@ This page attempts to document the features that various MQTT servers (brokers) 
 |[Mongoose](https://github.com/cesanta/mongoose)|✔|✔|✔|✔|✔|✘|✔|✔|✘|✔|✔|✘|✔|
 |[moquette](https://github.com/andsel/moquette)|✔|✔|✔|?|✔|✘|✔|✔|**rm**|✔|✘|✘|✔|
 |[mosca](https://github.com/moscajs/mosca)|✔|✔|✘|✔|✘|✘|✔|✔|✘|✔|✘|✘|✘|
-|[mosquitto](https://mosquitto.org/)|✔|✔|✔|✔|✔|✔|✔|✔|§|✔|✔|✘|✔|
+|[mosquitto](https://mosquitto.org/)|✔|✔|✔|✔|✔|✔|✔|✔|§|✔|✔|✔|✔|
 |[MQTT.js](https://github.com/mqttjs/MQTT.js)|✔|✔|✔|§|✘|✘|✔|✔|✘|✔|✘|✘|✔|
 |[MQTTnet](https://github.com/chkr1011/MQTTnet)|✔|✔|✔|§|§|§|✔|✔|§|§|§|**rm**|✔|
 |[MqttWk](https://github.com/Wizzercn/MqttWk)|✔|✔|✔|✔|✔|?|✔|✔|✔|✔|✘|✘|✔|
