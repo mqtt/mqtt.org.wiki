@@ -51,15 +51,6 @@ _info_ | [information page](https://www.hivemq.com/try-out/), [stastistics and d
 
 field | value
 ------|------
-_address_ | `www.cloudmqtt.com` (Note: actual host varies, see dashboard)
-_port_ | `18443`, `28443` (SSL)
-_type_ | mosquitto
-_info_ | requires signup/username and password, [pricing](http://www.cloudmqtt.com/plans.html) (free plan available), [documentation](http://www.cloudmqtt.com/docs.html)
-
-***
-
-field | value
-------|------
 _address_ | `mqtt.dioty.co` 
 _port_ | `1883` (MQTT), `8883` (MQTT+SSL), `8080` (WebSockets), `8880` (WebSockets+SSL)
 _type_ | `mosca`
