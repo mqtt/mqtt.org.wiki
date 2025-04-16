@@ -127,3 +127,12 @@ _info_ | requires sign-up, free plan available (30 data points per minute, 30 da
 | _port_    | `1883`, `8883` (SSL), `8884` (SSL+Client certificate), `8083` (WebSockets), `8084`(WebSockets+SSL) |
 | _type_    | EMQ X                                                        |
 | _info_    | [web page](https://www.emqx.io/mqtt/public-mqtt5-broker)     |
+
+***
+
+field | value
+------|------
+_address_ | [`CloudAMQP`](https://www.cloudamqp.com)
+_port_ | `1883` (TCP), `8883` (SSL), `443` (Secure WebSockets)
+_type_ | LavinMQ/RabbitMQ
+_info_ | requires sign-up, free plan available (40 connections, 2 million messages/month), [MQTT Docs](https://www.cloudamqp.com/docs/mqtt.html).
