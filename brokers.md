@@ -25,3 +25,4 @@
 - [Gmqtt](https://github.com/DrmagicE/gmqtt). MQTT broker written in Go.
 - [RSMB](../Really-Small-Message-Broker) Really Small Message Broker originally from IBM, inspired Mosquitto, written in C, supports MQTT-SN, largely regarded as deprecated
 - [MQTTSNGateway](https://github.com/eclipse/paho.mqtt-sn.embedded-c/tree/master/MQTTSNGateway) - component of Paho's [Embedded MQTT-SN C/C++ Client](https://www.eclipse.org/paho/index.php?page=clients/c/embedded-sn/index.php) connects MQTT-SN clients with an MQTT server
+- [RMQTT](https://github.com/rmqtt/rmqtt)
