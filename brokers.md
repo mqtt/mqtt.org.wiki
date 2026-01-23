@@ -10,7 +10,7 @@
 - [Mosca](http://www.mosca.io/). More recently by the same author: [Aedes](https://www.npmjs.com/package/aedes)
 - [MQTT Dashboard](http://mqttdashboard.com/dashboard)
 - [Eclipse IoT](http://iot.eclipse.org/)
-- [VerneMQ](https://verne.mq)
+- [VerneMQ](https://vernemq.com/)
 - [Solace](http://dev.solacesystems.com)
 - [CloudMQTT](https://www.cloudmqtt.com)
 - [EMQ X](https://github.com/emqx/emqx). Scalable and Reliable Real-time MQTT 5.0 Message Broker for IoT in 5G Era.
